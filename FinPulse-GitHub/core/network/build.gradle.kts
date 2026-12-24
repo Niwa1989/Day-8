@@ -1,0 +1,2 @@
+plugins { id("finpulse.android.library"); alias(libs.plugins.hilt); alias(libs.plugins.ksp); alias(libs.plugins.kotlin.serialization) }
+dependencies { implementation(project(":core:model")); implementation(libs.coroutines); implementation(libs.hilt); ksp(libs.hilt.compiler); implementation(project(":core:database")); implementation(libs.retrofit); implementation(libs.retrofit.json); implementation(libs.okhttp); implementation(libs.serialization); implementation(libs.work); implementation(libs.hilt.work); ksp(libs.hilt.worker.compiler) }

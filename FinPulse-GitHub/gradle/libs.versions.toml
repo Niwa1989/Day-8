@@ -1,0 +1,45 @@
+[versions]
+agp = "8.9.1"
+kotlin = "2.1.20"
+ksp = "2.1.20-1.0.32"
+hilt = "2.56.1"
+compose = "2025.04.01"
+[libraries]
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-material = { module = "androidx.compose.material3:material3" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+activity = { module = "androidx.activity:activity-compose", version = "1.10.1" }
+lifecycle = { module = "androidx.lifecycle:lifecycle-runtime-compose", version = "2.8.7" }
+lifecycle-vm = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version = "2.8.7" }
+navigation = { module = "androidx.navigation:navigation-compose", version = "2.8.9" }
+hilt = { module = "com.google.dagger:hilt-android", version.ref = "hilt" }
+hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "hilt" }
+hilt-compose = { module = "androidx.hilt:hilt-navigation-compose", version = "1.2.0" }
+hilt-work = { module = "androidx.hilt:hilt-work", version = "1.2.0" }
+hilt-worker-compiler = { module = "androidx.hilt:hilt-compiler", version = "1.2.0" }
+room = { module = "androidx.room:room-runtime", version = "2.7.0" }
+room-ktx = { module = "androidx.room:room-ktx", version = "2.7.0" }
+room-paging = { module = "androidx.room:room-paging", version = "2.7.0" }
+room-compiler = { module = "androidx.room:room-compiler", version = "2.7.0" }
+paging = { module = "androidx.paging:paging-compose", version = "3.3.6" }
+coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version = "1.10.1" }
+serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version = "1.8.0" }
+datastore = { module = "androidx.datastore:datastore-preferences", version = "1.1.4" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version = "2.11.0" }
+retrofit-json = { module = "com.squareup.retrofit2:converter-kotlinx-serialization", version = "2.11.0" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version = "4.12.0" }
+work = { module = "androidx.work:work-runtime-ktx", version = "2.10.0" }
+biometric = { module = "androidx.biometric:biometric", version = "1.1.0" }
+fragment = { module = "androidx.fragment:fragment-ktx", version = "1.8.6" }
+junit = { module = "junit:junit", version = "4.13.2" }
+paging-common = { module = "androidx.paging:paging-common", version = "3.3.6" }
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }

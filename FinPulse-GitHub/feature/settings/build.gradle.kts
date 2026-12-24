@@ -1,0 +1,3 @@
+plugins { id("finpulse.android.library"); alias(libs.plugins.hilt); alias(libs.plugins.ksp); alias(libs.plugins.kotlin.compose) }
+android { buildFeatures { compose = true } }
+dependencies { implementation(libs.activity); implementation(project(":core:model")); implementation(libs.coroutines); implementation(libs.hilt); ksp(libs.hilt.compiler); implementation(platform(libs.compose.bom)); implementation(libs.compose.ui); implementation(libs.compose.material); implementation(libs.compose.foundation); implementation(libs.lifecycle); implementation(libs.lifecycle.vm); implementation(libs.hilt.compose); implementation(libs.paging); implementation(project(":core:ui")) }
